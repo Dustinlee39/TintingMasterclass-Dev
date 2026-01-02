@@ -1,0 +1,160 @@
+/* =============================
+   Tinting Masterclass Reference Guide
+   Global Styles
+   ============================= */
+
+/* Base */
+html {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    background: #fdfdfd;
+    color: #111;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 1rem;
+}
+
+/* Header & Navigation */
+header {
+    background: #ffffff;
+    border-bottom: 2px solid #007bff;
+    padding: 1rem 0;
+}
+
+header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.8rem;
+    color: #007bff;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    color: #007bff;
+    border-radius: 4px;
+    display: block;
+    transition: background 0.2s;
+}
+
+nav ul li a:hover {
+    background: #e0f0ff;
+}
+
+nav ul li.active a {
+    background: #007bff;
+    color: #fff;
+}
+
+/* Main content */
+main h2 {
+    color: #007bff;
+    margin-top: 1.5rem;
+}
+
+main h3 {
+    color: #005fa3;
+    margin-top: 1rem;
+}
+
+p, ul, ol {
+    margin-bottom: 1rem;
+}
+
+ul {
+    padding-left: 1.2rem;
+}
+
+/* Callouts */
+.callout {
+    border-left: 4px solid #007bff;
+    padding: 0.5rem 1rem;
+    margin: 1rem 0;
+    background: #f5faff;
+    border-radius: 4px;
+}
+
+.note {
+    border-color: #28a745;
+    background: #f0fff4;
+}
+
+.warning {
+    border-color: #dc3545;
+    background: #fff0f0;
+}
+
+.pro-tip {
+    border-color: #ffc107;
+    background: #fffbe5;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 0.5rem;
+    text-align: left;
+}
+
+table th {
+    background: #f0f0f0;
+}
+
+table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* Pre/code blocks */
+pre {
+    background: #f5f5f5;
+    padding: 0.75rem;
+    overflow-x: auto;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+code {
+    font-family: monospace;
+}
+
+/* Footer */
+footer {
+    background: #f5f5f5;
+    border-top: 1px solid #ddd;
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
